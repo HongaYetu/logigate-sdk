@@ -1,0 +1,39 @@
+{
+    "name": "hongayetu/logigate-sdk",
+    "description": "SDK para integração com a API do Logigate ERP da plataforma Honga Yetu",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Honga Yetu",
+            "email": "dev@hongayetu.ao"
+        }
+    ],
+    "require": {
+        "php": "^8.1",
+        "guzzlehttp/guzzle": "^7.0"
+    },
+    "suggest": {
+        "illuminate/support": "Para integração Laravel (ServiceProvider, Facade, config publicável)"
+    },
+    "autoload": {
+        "psr-4": {
+            "HongaYetu\\LogigateSDK\\": "src/"
+        },
+        "files": [
+            "src/helpers.php"
+        ]
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "HongaYetu\\LogigateSDK\\LogigateServiceProvider"
+            ],
+            "aliases": {
+                "Logigate": "HongaYetu\\LogigateSDK\\Facades\\Logigate"
+            }
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
