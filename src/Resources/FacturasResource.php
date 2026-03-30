@@ -23,6 +23,11 @@ class FacturasResource
         return $this->client->post('/facturacao/facturas/emitir', $dados);
     }
 
+    public function anular(int $id, array $dados): array
+    {
+        return $this->client->post("/facturacao/facturas/{$id}/anular", $dados);
+    }
+
     /**
      * Obter PDF em base64 (JSON).
      */
